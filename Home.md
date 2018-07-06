@@ -8,4 +8,4 @@ Any advice you want to tell me, just give me an mail to alfredzhang83@gmail.com.
 
 BTW, we are digging something here, in our Great Data Warehouse. That's a wonderful thing, isn't it ?
 
-Any advice , our question, you can mail me or just reply under this wiki page, that's encouraged !
+Any advice , our question, you can mail me or just reply under this wiki page, it will be encouraged !
